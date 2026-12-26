@@ -1,11 +1,5 @@
 'use strict';
 
-/*
-  Hafteh-Negar - Weekly Habit Tracker
-  Week order: Saturday (index 0) through Friday (index 6).
-  Best streak: longest consecutive run of true values within one habit's seven checks.
-*/
-
 const DAY_NAMES = ['ش', 'ی', 'د', 'س', 'چ', 'پ', 'ج'];
 const STORAGE_KEY = 'hafteh-negar-data-v1';
 
